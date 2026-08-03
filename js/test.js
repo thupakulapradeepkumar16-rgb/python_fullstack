@@ -31,3 +31,24 @@ function greetstudent(name){
 }
 greetstudent(student_name)
 
+
+
+
+
+// write a function to square a number
+// write a function to odd or even number
+function squareNumber(num) {
+    return num* num;
+}
+x=squareNumber(5);
+console.log("square of 5 is: ",x)
+//write a function to odd or even number
+function checkOddEven(num) {
+    if (num % 2 === 0) {
+        return "Even";
+    }else{
+        return "Odd";
+    }
+}
+console.log("Check if 7 is odd or even: ", checkOddEven(7));
+
