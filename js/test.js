@@ -21,7 +21,7 @@ console.log("Value of pi is: " +pi)
 let student={
     name:"pradeep",
     age:21,
-    course:"Python Full Stack"
+    course:"Python Full Stack",
     fee:10000
 }
 console.log("Student details: ",student)
